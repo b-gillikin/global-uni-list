@@ -5,15 +5,45 @@
     "blob_sha": "cb81ab444d0f80cee5f963491b563720b0004b43",
     "data_rows": 21175
   },
-  "next_row": 6,
+  "next_row": 32,
   "completed_ranges": [],
-  "excluded_ranges": [],
+  "excluded_ranges": [
+    [
+      27,
+      27
+    ]
+  ],
   "partial_rows": [
     1,
     2,
     3,
     4,
-    5
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    29,
+    30,
+    31
   ],
   "last_reported_milestone": 0,
   "completed_count": 0,
@@ -27,19 +57,15 @@
     "mode": "manual",
     "assigned_rows": [
       1,
-      5
+      31
     ],
-    "searched_rows": [
-      1,
-      2,
-      3,
-      4,
-      5
-    ],
+    "institution_queries_submitted": 30,
+    "attributable_results": 17,
     "completed": 0,
-    "partial": 5,
-    "cleanup_records_updated": 2,
-    "note": "Initial discovery and regulator verification performed; remaining discovery not completed in this execution."
+    "partial": 30,
+    "excluded": 1,
+    "cleanup_records_added": 9,
+    "note": "Institution-specific initial search queries submitted across full batch; pooled results limited. Multi-angle searches and verification remain outstanding; no full completion credit."
   },
   "write_protocol_test": {
     "date": "2026-12-10",
@@ -48,14 +74,14 @@
   },
   "row_stages": {
     "1": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "done",
-        "query": "site:universitatcarlemany.com profesor docente convocatoria colaborador internacional curso verano",
+        "query": "site:universitatcarlemany.com professor docent convocatoria internacional curso verano",
         "sources": [
           "https://www.universitatcarlemany.com/universidad"
         ],
-        "note": "Initial search returned institutional/degree information; targeted calls and other angles remain."
+        "note": "Query submitted in parallel batch; no attributable result in visible response; retry targeted search."
       },
       "visiting_teaching": {
         "status": "partial",
@@ -74,15 +100,15 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Complete remaining discovery and verification; institutional status may affect applicability."
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
     },
     "2": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "partial",
         "query": "site:uda.ad professor visitant mobilitat docent curs estiu convocatòria",
         "sources": [],
-        "note": "Search issued; no attributable results in returned batch; retry individual search."
+        "note": "Query submitted in parallel batch; no attributable result in visible response; retry targeted search."
       },
       "visiting_teaching": {
         "status": "partial",
@@ -101,17 +127,17 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Complete remaining discovery and verification; institutional status may affect applicability."
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
     },
     "3": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "done",
-        "query": "site:kic.ac.ae visiting faculty teaching international summer school",
+        "query": "Al Khawarizmi International College visiting teaching Liwa merger CAA",
         "sources": [
           "https://caa.ae/Pages/Institutes/Details.aspx?GUID=2"
         ],
-        "note": "Regulator confirms inactive institution merged into Liwa University; original institution no longer a viable independent host; reconcile successor."
+        "note": "Institution-attributable result returned; further discovery required."
       },
       "visiting_teaching": {
         "status": "partial",
@@ -130,17 +156,18 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Complete remaining discovery and verification; institutional status may affect applicability."
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
     },
     "4": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "done",
-        "query": "site:euc.ac.ae visiting faculty teaching continuing education course instructor",
+        "query": "European University College Dubai visiting faculty continuing education CAA licensure",
         "sources": [
-          "https://www.caa.ae/Pages/Institutes/All.aspx"
+          "https://www.caa.ae/Pages/Institutes/All.aspx",
+          "https://www.caa.ae/Pages/Institutes/Details.aspx?GUID=52"
         ],
-        "note": "Regulator lists licensure revoked; check continuing authorization and exact record."
+        "note": "Institution-attributable result returned; further discovery required."
       },
       "visiting_teaching": {
         "status": "partial",
@@ -159,18 +186,18 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Complete remaining discovery and verification; institutional status may affect applicability."
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
     },
     "5": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "done",
-        "query": "site:cud.ac.ae visiting professor international teaching summer school instructor proposal",
+        "query": "site:cud.ac.ae visiting professor international faculty summer school instructor",
         "sources": [
           "https://www.cud.ac.ae/news/cud-hosts-ussun-workshop-strengthen-student-leadership-and-cultural-exchange",
           "https://www.cud.ac.ae/sustainability/researchers-in-sustainability/list-of-researchers"
         ],
-        "note": "Initial results include student workshop and visiting faculty listing, not open calls; further discovery remains."
+        "note": "Query submitted in parallel batch; no attributable result in visible response; retry targeted search."
       },
       "visiting_teaching": {
         "status": "partial",
@@ -189,7 +216,687 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Complete remaining discovery and verification; institutional status may affect applicability."
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "6": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "Alhosn University visiting faculty teaching CAA revoked",
+        "sources": [
+          "https://www.caa.ae/Pages/Institutes/Details.aspx?GUID=34"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "7": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "partial",
+        "query": "site:hw.ac.uk Dubai visiting lecturer summer school faculty proposal",
+        "sources": [],
+        "note": "Query submitted in parallel batch; no attributable result in visible response; retry targeted search."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "8": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "site:aue.ae visiting professor international faculty summer school teaching",
+        "sources": [
+          "https://aue.ae/careers/"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "9": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "partial",
+        "query": "site:sorbonne.ae visiting professor summer school teaching call",
+        "sources": [],
+        "note": "Query submitted in parallel batch; no attributable result in visible response; retry targeted search."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "10": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "Ittihad University UAE visiting faculty CAA licensure",
+        "sources": [
+          "https://caa.ae/Pages/Institutes/Details.aspx?GUID=19"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "11": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "partial",
+        "query": "site:rakmhsu.com visiting faculty international teaching workshop instructor",
+        "sources": [],
+        "note": "Query submitted in parallel batch; no attributable result in visible response; retry targeted search."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "12": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "Al Ghurair University CAA visiting teaching licensure",
+        "sources": [
+          "https://caa.ae/Pages/Institutes/Details.aspx?GUID=1"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "13": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "site:hbmsu.ac.ae visiting professor international teaching trainer proposal",
+        "sources": [
+          "https://careers.hbmsu.ac.ae/jobs/2970"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "14": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "site:buid.ac.ae visiting staff teaching summer school executive education",
+        "sources": [
+          "https://ess.buid.ac.ae/career/job/21"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "15": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "site:uowdubai.ac.ae visiting faculty international summer school instructor",
+        "sources": [
+          "https://employment.uowdubai.ac.ae/vacancy/162797"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "16": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "partial",
+        "query": "site:dpc.edu visiting faculty Dubai pharmacy teaching courses",
+        "sources": [],
+        "note": "Query submitted in parallel batch; no attributable result in visible response; retry targeted search."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "17": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "University of Jazeera Dubai CAA visiting faculty",
+        "sources": [
+          "https://caa.ae/Pages/Institutes/Details.aspx?GUID=87"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "18": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "site:bits-pilani.ac.in Dubai visiting faculty summer school teaching",
+        "sources": [
+          "https://www.bits-pilani.ac.in/career/faculty-positions/"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "19": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "University of Modern Sciences Dubai CAA visiting professor",
+        "sources": [
+          "https://caa.ae/Pages/Institutes/Details.aspx?GUID=122"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "20": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "site:rit.edu Dubai visiting faculty summer school executive teaching",
+        "sources": [
+          "https://www.rit.edu/dubai/employment"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "21": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "American College of Dubai visiting faculty CAA licensure",
+        "sources": [
+          "https://caa.ae/Pages/Institutes/Details.aspx?GUID=6"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "22": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "partial",
+        "query": "site:spjain.ae visiting faculty executive education instructor proposal",
+        "sources": [],
+        "note": "Query submitted in parallel batch; no attributable result in visible response; retry targeted search."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "23": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "partial",
+        "query": "Skyline University College visiting faculty summer school CAA",
+        "sources": [],
+        "note": "Query submitted in parallel batch; no attributable result in visible response; retry targeted search."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "24": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "College of Islamic and Arabic Studies Dubai Al Wasl visiting teaching",
+        "sources": [
+          "https://alwasl.ac.ae/en/employment/"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "25": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "partial",
+        "query": "site:ecae.ac.ae visiting faculty international teaching professional development",
+        "sources": [],
+        "note": "Query submitted in parallel batch; no attributable result in visible response; retry targeted search."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "26": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "MODUL University Dubai visiting lecturer summer school instructor CAA",
+        "sources": [
+          "https://www.caa.ae/Pages/Institutes/All.aspx"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "28": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "partial",
+        "query": "site:uaeu.ac.ae visiting professor short term teaching summer school call",
+        "sources": [],
+        "note": "Query submitted in parallel batch; no attributable result in visible response; retry targeted search."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "29": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "partial",
+        "query": "site:imt.ac.ae visiting faculty executive education teaching proposal",
+        "sources": [],
+        "note": "Query submitted in parallel batch; no attributable result in visible response; retry targeted search."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "30": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "Masdar Institute merger Khalifa University visiting teaching",
+        "sources": [
+          "https://www.ku.ac.ae/history"
+        ],
+        "note": "Institution-attributable result returned; further discovery required."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+    },
+    "31": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "partial",
+        "query": "site:lu.ac.ae visiting professor international teaching summer school",
+        "sources": [],
+        "note": "Query submitted in parallel batch; no attributable result in visible response; retry targeted search."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial query only"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "not_started"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
     }
   }
 }
