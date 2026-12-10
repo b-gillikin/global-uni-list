@@ -5,10 +5,16 @@
     "blob_sha": "cb81ab444d0f80cee5f963491b563720b0004b43",
     "data_rows": 21175
   },
-  "next_row": 1,
+  "next_row": 6,
   "completed_ranges": [],
   "excluded_ranges": [],
-  "partial_rows": [],
+  "partial_rows": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
   "last_reported_milestone": 0,
   "completed_count": 0,
   "prior_scan": {
@@ -16,10 +22,174 @@
     "rows_previously_assigned": "1–300",
     "note": "Earlier incomplete/failed attempts are not completion credit; restart at row 1."
   },
-  "last_run": null,
+  "last_run": {
+    "date": "2026-12-10",
+    "mode": "manual",
+    "assigned_rows": [
+      1,
+      5
+    ],
+    "searched_rows": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "completed": 0,
+    "partial": 5,
+    "cleanup_records_updated": 2,
+    "note": "Initial discovery and regulator verification performed; remaining discovery not completed in this execution."
+  },
   "write_protocol_test": {
     "date": "2026-12-10",
     "type": "interactive update and read-back test",
     "research_completion_credit": 0
+  },
+  "row_stages": {
+    "1": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "site:universitatcarlemany.com profesor docente convocatoria colaborador internacional curso verano",
+        "sources": [
+          "https://www.universitatcarlemany.com/universidad"
+        ],
+        "note": "Initial search returned institutional/degree information; targeted calls and other angles remain."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial combined search only; targeted follow-up outstanding"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "partial",
+        "note": "Initial combined search only"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Complete remaining discovery and verification; institutional status may affect applicability."
+    },
+    "2": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "partial",
+        "query": "site:uda.ad professor visitant mobilitat docent curs estiu convocatòria",
+        "sources": [],
+        "note": "Search issued; no attributable results in returned batch; retry individual search."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial combined search only; targeted follow-up outstanding"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "partial",
+        "note": "Initial combined search only"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Complete remaining discovery and verification; institutional status may affect applicability."
+    },
+    "3": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "site:kic.ac.ae visiting faculty teaching international summer school",
+        "sources": [
+          "https://caa.ae/Pages/Institutes/Details.aspx?GUID=2"
+        ],
+        "note": "Regulator confirms inactive institution merged into Liwa University; original institution no longer a viable independent host; reconcile successor."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial combined search only; targeted follow-up outstanding"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "partial",
+        "note": "Initial combined search only"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Complete remaining discovery and verification; institutional status may affect applicability."
+    },
+    "4": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "site:euc.ac.ae visiting faculty teaching continuing education course instructor",
+        "sources": [
+          "https://www.caa.ae/Pages/Institutes/All.aspx"
+        ],
+        "note": "Regulator lists licensure revoked; check continuing authorization and exact record."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial combined search only; targeted follow-up outstanding"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "partial",
+        "note": "Initial combined search only"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Complete remaining discovery and verification; institutional status may affect applicability."
+    },
+    "5": {
+      "attempts": 1,
+      "initial_discovery": {
+        "status": "done",
+        "query": "site:cud.ac.ae visiting professor international teaching summer school instructor proposal",
+        "sources": [
+          "https://www.cud.ac.ae/news/cud-hosts-ussun-workshop-strengthen-student-leadership-and-cultural-exchange",
+          "https://www.cud.ac.ae/sustainability/researchers-in-sustainability/list-of-researchers"
+        ],
+        "note": "Initial results include student workshop and visiting faculty listing, not open calls; further discovery remains."
+      },
+      "visiting_teaching": {
+        "status": "partial",
+        "note": "Initial combined search only; targeted follow-up outstanding"
+      },
+      "international_mobility": {
+        "status": "not_started"
+      },
+      "summer_intensives": {
+        "status": "partial",
+        "note": "Initial combined search only"
+      },
+      "executive_proposals": {
+        "status": "not_started"
+      },
+      "primary_verification": {
+        "status": "not_started"
+      },
+      "outstanding": "Complete remaining discovery and verification; institutional status may affect applicability."
+    }
   }
 }
