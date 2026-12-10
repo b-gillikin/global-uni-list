@@ -1098,23 +1098,37 @@
     "status": "diagnostic test marker",
     "progressive_v2": {
       "protocol_version": 2,
-      "last_passed_stage": "A",
-      "next_stage": "B",
+      "last_passed_stage": "B",
+      "next_stage": "C",
       "consecutive_failures": 0,
       "status": "active",
-      "date": "2026-12-10T19:54:42Z",
+      "date": "2026-12-10",
       "operation_evidence": {
         "checkpoint_read": "PASS",
         "json_parse": "PASS",
-        "blob_sha": "4c2fac4df8462dcbd45d698a9516b1fd6820e5ce",
+        "blob_sha": "8474c6efa4c2a7ba4f41c30bd8c5c0d687c7ab8b",
         "next_row": 32,
-        "completed_count": 0
+        "completed_count": 0,
+        "csv_sha": "cb81ab444d0f80cee5f963491b563720b0004b43",
+        "csv_line": 3,
+        "institution": "University of Andorra",
+        "searches": [
+          "visiting teaching",
+          "summer school instructor",
+          "international teaching mobility"
+        ],
+        "execution_mode": "manual inline rerun"
       },
       "counts": {
         "investigations": 0,
-        "production_credit": 0
+        "production_credit": 0,
+        "searches": 3
       },
-      "public_source_urls": []
+      "public_source_urls": [
+        "https://www.uda.ad/wp-content/uploads/2017/10/AutoinformeBH.pdf#page=8",
+        "https://www.uda.ad/wp-content/uploads/2024/04/AuladEstiu2024.pdf#page=2",
+        "https://www.uda.ad/wp-content/uploads/2023/02/CAT-ANG-2023.pdf#page=21"
+      ]
     }
   }
 }
