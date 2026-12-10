@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "dataset": {
+    "path": "global-uni-list.csv",
+    "blob_sha": "cb81ab444d0f80cee5f963491b563720b0004b43",
+    "data_rows": 21175
+  },
+  "next_row": 1,
+  "completed_ranges": [],
+  "excluded_ranges": [],
+  "partial_rows": [],
+  "last_reported_milestone": 0,
+  "completed_count": 0,
+  "prior_scan": {
+    "fully_completed_confirmed": 0,
+    "rows_previously_assigned": "1–300",
+    "note": "Earlier incomplete/failed attempts are not completion credit; restart at row 1."
+  },
+  "last_run": null
+}
