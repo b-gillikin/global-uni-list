@@ -1092,5 +1092,9 @@
         "note": "Visiting academic job includes academic-year responsibilities; no short-term call established"
       }
     }
+  },
+  "diagnostic_unattended_test": {
+    "date": "2026-12-10",
+    "status": "diagnostic test marker"
   }
 }
