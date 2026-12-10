@@ -1095,6 +1095,26 @@
   },
   "diagnostic_unattended_test": {
     "date": "2026-12-10",
-    "status": "diagnostic test marker"
+    "status": "diagnostic test marker",
+    "progressive_v2": {
+      "protocol_version": 2,
+      "last_passed_stage": "A",
+      "next_stage": "B",
+      "consecutive_failures": 0,
+      "status": "active",
+      "date": "2026-12-10T19:54:42Z",
+      "operation_evidence": {
+        "checkpoint_read": "PASS",
+        "json_parse": "PASS",
+        "blob_sha": "4c2fac4df8462dcbd45d698a9516b1fd6820e5ce",
+        "next_row": 32,
+        "completed_count": 0
+      },
+      "counts": {
+        "investigations": 0,
+        "production_credit": 0
+      },
+      "public_source_urls": []
+    }
   }
 }
