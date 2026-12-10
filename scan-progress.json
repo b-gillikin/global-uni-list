@@ -54,18 +54,32 @@
   },
   "last_run": {
     "date": "2026-12-10",
-    "mode": "manual",
-    "assigned_rows": [
+    "mode": "manual first-batch revisit",
+    "searched_rows": [
       1,
+      2,
+      5,
+      7,
+      8,
+      9,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      20,
+      22,
+      23,
+      24,
+      25,
+      28,
+      29,
       31
     ],
-    "institution_queries_submitted": 30,
-    "attributable_results": 17,
     "completed": 0,
-    "partial": 30,
-    "excluded": 1,
-    "cleanup_records_added": 9,
-    "note": "Institution-specific initial search queries submitted across full batch; pooled results limited. Multi-angle searches and verification remain outstanding; no full completion credit."
+    "partial": 20,
+    "note": "Actual web search results reviewed; selected primary pages opened. No new allocation. Remaining stages incomplete."
   },
   "write_protocol_test": {
     "date": "2026-12-10",
@@ -74,7 +88,7 @@
   },
   "row_stages": {
     "1": {
-      "attempts": 2,
+      "attempts": 3,
       "initial_discovery": {
         "status": "done",
         "query": "site:universitatcarlemany.com professor docent convocatoria internacional curso verano",
@@ -100,10 +114,19 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://www.universitatcarlemany.com/actualidad/noticias/la-empleabilidad-como-eje-central-de-la-segunda-ponencia-online-del-ciclo-anual-de-conferencias-ucma"
+        ],
+        "note": "Historical online lecture, no open multi-session call"
+      }
     },
     "2": {
-      "attempts": 2,
+      "attempts": 3,
       "initial_discovery": {
         "status": "partial",
         "query": "site:uda.ad professor visitant mobilitat docent curs estiu convocatòria",
@@ -127,7 +150,16 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://www.uda.ad/wp-content/uploads/2022/03/PLA-DIGUALTAT-UDA.pdf"
+        ],
+        "note": "Visiting teaching described in institutional mobility agreement; summer AI course surfaced, instructor call not established"
+      }
     },
     "3": {
       "attempts": 2,
@@ -189,7 +221,7 @@
       "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
     },
     "5": {
-      "attempts": 2,
+      "attempts": 3,
       "initial_discovery": {
         "status": "done",
         "query": "site:cud.ac.ae visiting professor international faculty summer school instructor",
@@ -216,7 +248,16 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://sdg.cud.ac.ae/people/sdg-4-quality-education/4-3-3/index.html"
+        ],
+        "note": "Certified trainers and professional courses; open instructor proposal not established"
+      }
     },
     "6": {
       "attempts": 1,
@@ -247,7 +288,7 @@
       "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
     },
     "7": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "partial",
         "query": "site:hw.ac.uk Dubai visiting lecturer summer school faculty proposal",
@@ -270,10 +311,19 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://www.hw.ac.uk/dubai/study/executive-education"
+        ],
+        "note": "Executive education uses practitioners; no open short-term instructor call established"
+      }
     },
     "8": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "done",
         "query": "site:aue.ae visiting professor international faculty summer school teaching",
@@ -298,10 +348,19 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://aue.ae/osiga/"
+        ],
+        "note": "Partner teaching exchanges and executive AI training; independent instructor application not established"
+      }
     },
     "9": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "partial",
         "query": "site:sorbonne.ae visiting professor summer school teaching call",
@@ -324,7 +383,16 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://www.sorbonne.ae/index.php/zh/research/partnerships-and-collaborations/collaborate-with-safir/affiliation-to-safir-and-visiting-fellowships"
+        ],
+        "note": "Research fellowship unpaid and expects existing contact; continuing education surfaced"
+      }
     },
     "10": {
       "attempts": 1,
@@ -355,7 +423,7 @@
       "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
     },
     "11": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "partial",
         "query": "site:rakmhsu.com visiting faculty international teaching workshop instructor",
@@ -378,7 +446,16 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://www.rakmhsu.ac.ae/sidc"
+        ],
+        "note": "Faculty development and continuing medical education; no open instructor call established"
+      }
     },
     "12": {
       "attempts": 1,
@@ -409,7 +486,7 @@
       "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
     },
     "13": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "done",
         "query": "site:hbmsu.ac.ae visiting professor international teaching trainer proposal",
@@ -434,10 +511,19 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://careers.hbmsu.ac.ae/"
+        ],
+        "note": "Online academic employment, not short-term course call"
+      }
     },
     "14": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "done",
         "query": "site:buid.ac.ae visiting staff teaching summer school executive education",
@@ -462,10 +548,19 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://www.buid.ac.ae/professional-training/about-pdi/"
+        ],
+        "note": "Professional development courses and institutional partnerships; instructor route not established"
+      }
     },
     "15": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "done",
         "query": "site:uowdubai.ac.ae visiting faculty international summer school instructor",
@@ -490,10 +585,19 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://employment.uowdubai.ac.ae/vacancy/176541"
+        ],
+        "note": "2027 AI instructor employment, not short-term call"
+      }
     },
     "16": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "partial",
         "query": "site:dpc.edu visiting faculty Dubai pharmacy teaching courses",
@@ -516,7 +620,16 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://dmu.ae/home/blog-post/college-of-pharmacy-launches-third-edition-of-preceptor-certificate-program/"
+        ],
+        "note": "Five-month pharmacy training program; no open external instructor call established"
+      }
     },
     "17": {
       "attempts": 1,
@@ -547,7 +660,7 @@
       "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
     },
     "18": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "done",
         "query": "site:bits-pilani.ac.in Dubai visiting faculty summer school teaching",
@@ -572,7 +685,16 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://www.bits-pilani.ac.in/faculty-affairs-division/non-tenured-on-campus/"
+        ],
+        "note": "Visiting appointment normally 3 months to 2 years; guest portal campus scope unresolved"
+      }
     },
     "19": {
       "attempts": 1,
@@ -603,7 +725,7 @@
       "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
     },
     "20": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "done",
         "query": "site:rit.edu Dubai visiting faculty summer school executive teaching",
@@ -628,7 +750,16 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://www.rit.edu/dubai/employment"
+        ],
+        "note": "Opened current visiting vacancies and MIS/data analytics job PDF: semester teaching, paid per credit; no short block established"
+      }
     },
     "21": {
       "attempts": 1,
@@ -659,7 +790,7 @@
       "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
     },
     "22": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "partial",
         "query": "site:spjain.ae visiting faculty executive education instructor proposal",
@@ -682,10 +813,19 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://www.spjain.ae/careers/faculty-recruitment/faqs"
+        ],
+        "note": "Direct recruitment and visiting assignments confirmed; assignment duration and compensation unresolved"
+      }
     },
     "23": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "partial",
         "query": "Skyline University College visiting faculty summer school CAA",
@@ -708,10 +848,19 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://www.hu.ac.ae/files/undergraduate-catalog.pdf"
+        ],
+        "note": "Historical executive education catalog; current institutional status and instructor route unresolved"
+      }
     },
     "24": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "done",
         "query": "College of Islamic and Arabic Studies Dubai Al Wasl visiting teaching",
@@ -736,10 +885,19 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://alwasl.ac.ae/en/about-the-centre-continuing-education-centre/"
+        ],
+        "note": "International trainers described; no open application established"
+      }
     },
     "25": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "partial",
         "query": "site:ecae.ac.ae visiting faculty international teaching professional development",
@@ -762,7 +920,16 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://www.ecae.ac.ae/ar/cec/services/teacher-training/"
+        ],
+        "note": "Short courses for teachers; no instructor application established"
+      }
     },
     "26": {
       "attempts": 1,
@@ -793,7 +960,7 @@
       "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
     },
     "28": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "partial",
         "query": "site:uaeu.ac.ae visiting professor short term teaching summer school call",
@@ -816,10 +983,19 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://www.uaeu.ac.ae/en/about/policies/pdf/academic_personnel/1_academic_appointments-en.pdf"
+        ],
+        "note": "Visiting teaching policy search result indicates semester load; short-term route unresolved"
+      }
     },
     "29": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "partial",
         "query": "site:imt.ac.ae visiting faculty executive education teaching proposal",
@@ -842,7 +1018,16 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://www.imt.ac.ae/faculty-development-program"
+        ],
+        "note": "Historical external-led faculty development; no open proposal established"
+      }
     },
     "30": {
       "attempts": 1,
@@ -873,7 +1058,7 @@
       "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
     },
     "31": {
-      "attempts": 1,
+      "attempts": 2,
       "initial_discovery": {
         "status": "partial",
         "query": "site:lu.ac.ae visiting professor international teaching summer school",
@@ -896,7 +1081,16 @@
       "primary_verification": {
         "status": "not_started"
       },
-      "outstanding": "Remaining targeted discovery and opportunity verification not completed; regulatory results recorded separately."
+      "outstanding": "Remaining separate discovery angles and primary-source checks; no completion credit.",
+      "teaching_followup": {
+        "status": "partial",
+        "date": "2026-12-10",
+        "query_summary": "Institution-specific search for visiting faculty, mobility, seasonal/intensive teaching and external trainers; additional targeted follow-up for selected institutions",
+        "sources": [
+          "https://careers.lu.ac.ae/author/hr/"
+        ],
+        "note": "Visiting academic job includes academic-year responsibilities; no short-term call established"
+      }
     }
   }
 }
