@@ -1,0 +1,2 @@
+University Teaching Scan connectivity test.
+Total universities: 21184.
