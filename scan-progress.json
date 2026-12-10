@@ -16,5 +16,10 @@
     "rows_previously_assigned": "1–300",
     "note": "Earlier incomplete/failed attempts are not completion credit; restart at row 1."
   },
-  "last_run": null
+  "last_run": null,
+  "write_protocol_test": {
+    "date": "2026-12-10",
+    "type": "interactive update and read-back test",
+    "research_completion_credit": 0
+  }
 }
